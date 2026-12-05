@@ -328,6 +328,8 @@ export default defineConfig({
 "3d-models": path.resolve(__dirname, "3d-models.html"),
 
         ceo: path.resolve(__dirname, "ceo.html"),
+        blogs: path.resolve(__dirname, "blogs.html"),
+        "blog-madina-mall-residency-lahore": path.resolve(__dirname, "blogs/madina-mall-residency-lahore.html"),
         project: path.resolve(__dirname, "project.html"),
         projects: path.resolve(__dirname, "projects.html")
       }

@@ -30,7 +30,9 @@ for(const origin of [MAIN]){
  assert.equal(resolveRoute(origin+'/project.html?id=invalid').kind,'notfound');
  assert.equal(resolveRoute(origin+'/sites/mall/index.html').kind,'notfound');
  for(const p of ['/robots.txt','/sitemap.xml']) assert.ok(fs.existsSync('dist'+resolveRoute(origin+p).path));
- assert.equal(resolveRoute(origin+'/blogs/').url,MAIN+'/contact-us/');
+ assert.equal(resolveRoute(origin+'/blogs/').kind,'rewrite');
+ assert.equal(resolveRoute(origin+'/blogs/madina-mall-residency-lahore/').kind,'rewrite');
+ assert.equal(resolveRoute(origin+'/blogs.html').url,MAIN+'/blogs/');
 }
 assert.equal(resolveRoute(MAIN+'/projects/madina-mall-residency/?id=upcoming').url,MAIN+'/projects/madina-mall-residency/');
 assert.equal(resolveRoute(MAIN+'/projects/madina-heights/').kind,'rewrite');
