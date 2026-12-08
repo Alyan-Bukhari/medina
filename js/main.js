@@ -128,6 +128,26 @@
         video.pause();
         return;
       }
+      // The hero video is the heaviest asset on the page (about 1 MB). Keep it
+      // out of the critical load path: start it only once the page has loaded
+      // and the main thread is idle, so it never competes with the hero image,
+      // fonts or first paint. The poster image shows until playback begins.
+      const srcEl = video.querySelector("source[data-src]");
+      if (srcEl) {
+        const loadVideo = () => {
+          if (!srcEl.dataset.src) return;
+          srcEl.src = srcEl.dataset.src;
+          srcEl.removeAttribute("data-src");
+          video.load();
+          video.play().catch(() => {});
+        };
+        const schedule = () => {
+          if ("requestIdleCallback" in window) requestIdleCallback(loadVideo, { timeout: 2000 });
+          else setTimeout(loadVideo, 1000);
+        };
+        if (document.readyState === "complete") schedule();
+        else window.addEventListener("load", schedule, { once: true });
+      }
       const io = new IntersectionObserver(
         (entries) => {
           entries.forEach((entry) => {
