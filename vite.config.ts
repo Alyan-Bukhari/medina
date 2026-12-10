@@ -173,6 +173,11 @@ function copyStatic() {
         }
       }
 
+      const rootFavicon = path.resolve(__dirname, "favicon.ico");
+      if (fs.existsSync(rootFavicon)) {
+        fs.copyFileSync(rootFavicon, path.join(dist, "favicon.ico"));
+      }
+
       const sitemapUrls = [];
 
       for (const page of STATIC_PAGES) {
