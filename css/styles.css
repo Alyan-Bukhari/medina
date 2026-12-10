@@ -491,7 +491,7 @@ body.is-radial-pinned .float-contact {
 
 .wordmark {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.45rem;
 }
 
@@ -503,6 +503,22 @@ body.is-radial-pinned .float-contact {
   letter-spacing: -0.03em;
   text-transform: uppercase;
   line-height: 1;
+}
+
+.wordmark-mark {
+  height: 2.1rem;
+  width: auto;
+  display: block;
+}
+
+.footer-wordmark {
+  display: block;
+}
+
+.footer-logo {
+  width: 11rem;
+  height: auto;
+  display: block;
 }
 
 .wordmark-sub {
