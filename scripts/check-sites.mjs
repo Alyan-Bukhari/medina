@@ -11,11 +11,11 @@ for(const page of pages) {
  assert.ok(!/realtek/i.test(html),page.url+' unrelated brand');
  for(const match of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) JSON.parse(match[1]);
  const r=resolveRoute(page.url);assert.equal(r.kind,'rewrite',page.url);assert.ok(fs.existsSync('dist'+r.path),r.path);
- for(const match of html.matchAll(/href="(https:\/\/www\.(?:madinadeveloper|madinaheights|madinamallandresidency)\.com[^"#]*)/g)) {
+ for(const match of html.matchAll(/href="(https:\/\/(?:www\.madinadevelopers\.com\.pk|www\.(?:madinadeveloper|madinaheights|madinamallandresidency)\.com)[^"#]*)/g)) {
   const r=resolveRoute(match[1].replace(/&amp;/g,'&'));assert.notEqual(r.kind,'notfound',page.url+' link '+match[1]);
  }
 }
-for(const host of ['madinadevelopers.pk','www.madinadevelopers.pk','madinadevelopers.com.pk','www.madinadevelopers.com.pk','madinadeveloper.com']) {
+for(const host of ['madinadevelopers.pk','www.madinadevelopers.pk','madinadevelopers.com.pk','madinadeveloper.com','www.madinadeveloper.com']) {
  assert.equal(resolveRoute('https://'+host+'/?utm_source=test').url,MAIN+'/?utm_source=test');
 }
 for(const [id,slug] of Object.entries(SLUGS)) {

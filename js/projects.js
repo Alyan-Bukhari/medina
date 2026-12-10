@@ -753,7 +753,7 @@
   function projectHref(id) {
     const slugs = {1:'la-monte-vista',2:'madina-heights-1',3:'madina-heights-2',4:'madina-heights-3',5:'madina-heights-4',6:'madina-heights-5',7:'madina-silver-heights',8:'madina-homes'};
     if (String(id) === 'upcoming') return 'https://www.madinamallandresidency.com/';
-    const origin = ['2','3','4','5','6','7'].includes(String(id)) ? 'https://www.madinaheights.com' : 'https://www.madinadeveloper.com';
+    const origin = ['2','3','4','5','6','7'].includes(String(id)) ? 'https://www.madinaheights.com' : 'https://www.madinadevelopers.com.pk';
     return slugs[id] ? origin + '/projects/' + slugs[id] + '/' : origin + '/projects/';
   }
 
