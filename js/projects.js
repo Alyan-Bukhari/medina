@@ -465,8 +465,8 @@
     {
       id: "upcoming",
       name: "Madina Mall & Residency",
-      location: "Bahria Town, Lahore",
-      address: "Bahria Town, Lahore",
+      location: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore",
+      address: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore",
       status: "LIVE",
       filter: "available",
       image: "images/madina-mall-featured.jpg",
@@ -477,16 +477,20 @@
       completion: null,
       timeline: "Now live",
       overview:
-        "Explore Madina Mall & Residency in Bahria Town Lahore. View apartment layouts, retail spaces, amenities and project photographs, and enquire about payment plans.",
+        "Explore Madina Mall & Residency in Bahria Orchard, Lahore. View apartment layouts, retail spaces, amenities and project photographs, and enquire about payment plans.",
       facts: [
         { label: "Status", value: "Live" },
         { label: "Installment", value: "36 months" },
-        { label: "Residences", value: "Studio, 1 bed, 2 bed, 3 bed" }
+        { label: "Residences", value: "Studio, 1 bed, 2 bed, 3 bed" },
+        { label: "Shops", value: "Ground to 2nd floor, Rs 5,236,000-63,283,000" }
       ],
       tags: ["Luxury Suites", "Premium Retail", "Apartment layouts"],
       gallery: [
         { src: "images/madina-mall-featured.jpg", alt: "Madina Mall & Residency exterior" },
         { src: "images/madina-mall-exterior-2.jpg", alt: "Madina Mall exterior view" },
+        { src: "images/madina-mall-exterior-front.jpg", alt: "Madina Mall & Residency front exterior view" },
+        { src: "images/madina-mall-exterior-angle.jpg", alt: "Madina Mall & Residency exterior, front angle view" },
+        { src: "images/madina-mall-exterior-side.jpg", alt: "Madina Mall & Residency exterior, side view" },
         { src: "images/mmr-retail.jpg", alt: "Premium retail interiors" },
         { src: "images/mmr-foodcourt.jpg", alt: "Food court" },
         { src: "images/mmr-pool.jpg", alt: "Swimming pool" },
@@ -508,9 +512,11 @@
             "Sky Jacuzzi",
             "Rooftop BBQ",
             "Cafeteria",
-            "Snooker Area",
+            "Snooker",
             "Paddle Tennis",
-            "Shopping Mall"
+            "Shopping Mall",
+            "Kids Day Care",
+            "Room Service"
           ]
         },
         {
@@ -521,8 +527,7 @@
             "Gym",
             "Sauna & Spa",
             "Yoga Platform",
-            "Kids Day Care",
-            "Fitness Center"
+            "Prayer Area"
           ]
         },
         {
@@ -531,16 +536,21 @@
           items: [
             "Smart Entry",
             "Grocery Mart",
+            "CCTV",
+            "E-Monitoring",
             "Valet Parking",
             "Laundry",
             "Pharmacy",
+            "Technical Staff",
+            "Trash Chute",
+            "Garbage Chute",
+            "Fire Fighting",
+            "Emergency Exit",
             "24/7 Security",
             "Passenger Lifts",
-            "Room Service",
-            "House Keeping",
-            "WiFi Access",
-            "CCTV",
-            "E-Monitoring"
+            "Wifi Access",
+            "Reception Area",
+            "House Keeping"
           ]
         }
       ],
@@ -558,31 +568,39 @@
           note: "36 months installment",
           rows: [
             ["Basement", "17.5%", "17.5%", "1%", "4%", "5%"],
-            ["Ground Floor", "17.5%", "17.5%", "1%", "4%", "5%"],
-            ["1st Floor", "17.5%", "17.5%", "1%", "4%", "5%"],
-            ["2nd Floor", "17.5%", "17.5%", "1%", "4%", "5%"]
+            ["Ground Floor, numbered shops", "15%", "15%", "1%", "6%", "4%"],
+            ["Ground Floor, A shops", "15%", "15%", "1%", "4.5%", "7%"],
+            ["1st Floor, numbered shops", "15%", "15%", "1%", "6%", "4%"],
+            ["1st Floor, A shops", "15%", "15%", "1%", "4.5%", "7%"],
+            ["2nd Floor", "15%", "15%", "1%", "6%", "4%"]
           ]
         },
         {
           title: "Residential 1% Payment Plan",
           note: "36 months installment",
-          rows: [["Apartment", "17.5%", "17.5%", "1%", "4%", "5%"]]
+          rows: [
+            ["Apartments 01-20", "15%", "15%", "1%", "4.5%", "7%"],
+            ["Apartments 1A-18A", "17.5%", "17.5%", "1%", "4%", "5%"]
+          ]
         }
       ],
       paymentNotes: [
         "Shown as percentages · ask our team for rupee amounts.",
+        "Apartments 01-20: 15% booking, 15% confirmation, 1% monthly for 36 months, 4.5% half-yearly, 7% on possession. Apartments 1A-18A: 17.5% booking, 17.5% confirmation, 1% monthly, 4% half-yearly, 5% on possession.",
+        "Ground and 1st floor shops split by type: numbered shops 15% booking, 6% half-yearly, 4% possession; A shops 15% booking, 4.5% half-yearly, 7% possession. Some ground shops are full payment only.",
+        "Basement pricing is on request.",
         "Front-facing units carry a 15% category charge.",
         "Areas are approximate gross figures.",
         "Applicable category charges will be added."
       ],
       floorPlanImages: [
-        { src: "images/madina-mall-floor-basement.jpg", alt: "Basement floor plan" },
+        { src: "images/madina-mall-floor-index.jpg", alt: "Floor plan overview" },
         { src: "images/madina-mall-floor-ground.jpg", alt: "Ground floor plan" },
-        { src: "images/madina-mall-floor-1-2.jpg", alt: "1st and 2nd floor plan" },
+        { src: "images/madina-mall-floor-first.jpg", alt: "1st floor plan" },
+        { src: "images/madina-mall-floor-second.jpg", alt: "2nd floor plan" },
+        { src: "images/madina-mall-floor-apartment.jpg", alt: "Apartment floor plan" },
         { src: "images/madina-mall-floor-amenities.jpg", alt: "Amenities floor plan" },
-        { src: "images/madina-mall-apt-studio.jpg", alt: "Studio apartment visual" },
-        { src: "images/madina-mall-apt-1bed.jpg", alt: "One-bed apartment visual" },
-        { src: "images/madina-mall-apt-2bed.jpg", alt: "Two-bed apartment visual" }
+        { src: "images/madina-mall-floor-basement.jpg", alt: "Basement floor plan" }
       ],
       videos: [
         {
@@ -594,7 +612,7 @@
       ],
       dossier: {
         copy:
-          "Madina Mall & Residency combines street-level shops, apartments above and a shared amenity deck in Bahria Town. Choose a studio, one-, two- or three-bed home on a 36-month, 1% construction-linked plan, with the schedule given in writing when you book.",
+          "Madina Mall & Residency combines street-level shops, apartments above and a shared amenity deck at Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore. Choose a studio, one-, two- or three-bed home on a 36-month plan, with the schedule given in writing when you book.",
         hero: "images/hero-1920.jpg",
         locImage: "images/madina-mall-exterior-2.jpg",
         caption: "Madina Mall & Residency at dusk",
@@ -602,7 +620,8 @@
         stats: [
           { label: "Installment", value: "36 months" },
           { label: "Unit types", value: "Studio / 1 Bed / 2 Bed / 3 Bed" },
-          { label: "Status", value: "Now booking" }
+          { label: "Status", value: "Now booking" },
+          { label: "Shops", value: "Ground to 2nd floor, Rs 5,236,000-63,283,000" }
         ],
         rate: null,
         months: 36,
@@ -610,8 +629,8 @@
           {
             id: "studio",
             name: "Studio",
-            area: 400,
-            blurb: "Living area, kitchenette and bathroom in one efficient layout, with the shortest plan to pay off.",
+            area: "305-380",
+            blurb: "Studios run 305 to 380 sq. ft. at Rs 15,500 per sq. ft. Living area, kitchenette and bathroom in one efficient layout.",
             hero: "images/mmr-studio.jpg",
             plan: "images/units/studio/floorplan.jpg",
             gallery: unitPhotos("studio", "Studio apartment"),
@@ -624,8 +643,8 @@
           {
             id: "1bed",
             name: "1 Bed",
-            area: 550,
-            blurb: "A separate bedroom with an open-plan living and kitchen area. Our most popular layout.",
+            area: "485-590",
+            blurb: "One-bed apartments run 485 to 590 sq. ft. at Rs 15,500 to 17,825 per sq. ft. A separate bedroom with an open-plan living and kitchen area. Our most popular layout.",
             hero: "images/mmr-1bed.jpg",
             plan: "images/units/1-bed/floorplan.jpg",
             gallery: unitPhotos("1-bed", "One-bed apartment"),
@@ -639,8 +658,8 @@
           {
             id: "2bed",
             name: "2 Bed",
-            area: 850,
-            blurb: "Two bedrooms, a family lounge and a terrace, sized for families in Bahria Town.",
+            area: "950-1,100",
+            blurb: "Two-bed apartments run 950 to 1,100 sq. ft. at Rs 17,825 per sq. ft. Two bedrooms, a family lounge and a terrace, sized for families in Bahria Orchard.",
             hero: "images/mmr-2bed.jpg",
             plan: "images/units/2-bed/floorplan.jpg",
             gallery: unitPhotos("2-bed", "Two-bed apartment"),
@@ -667,10 +686,10 @@
           {
             id: "ground",
             name: "Ground",
-            desc: "18 shops around the central escalators on the main retail level.",
-            units: "18 shops",
-            sizes: "See blueprint",
-            rate: null,
+            desc: "21 shops around the central escalators on the main retail level.",
+            units: "21 shops",
+            sizes: "250-1,046 sq ft",
+            rate: "Rs 55,000-63,250 per sq ft",
             use: "Premium retail",
             image: "images/madina-mall-floor-ground.jpg"
           },
@@ -679,20 +698,20 @@
             name: "1st Floor",
             desc: "Brand outlets and commercial suites on the upper retail level.",
             units: "25 shops",
-            sizes: "See blueprint",
-            rate: null,
+            sizes: "215-745 sq ft",
+            rate: "Rs 34,000-39,100 per sq ft",
             use: "Brands & commercial",
-            image: "images/madina-mall-floor-1-2.jpg"
+            image: "images/madina-mall-floor-first.jpg"
           },
           {
             id: "second",
             name: "2nd Floor",
             desc: "Fashion and lifestyle shops on the same layout at a lower rate.",
             units: "25 shops",
-            sizes: "See blueprint",
-            rate: null,
+            sizes: "170-400 sq ft",
+            rate: "Rs 28,000-32,200 per sq ft",
             use: "Fashion & lifestyle",
-            image: "images/madina-mall-floor-1-2.jpg"
+            image: "images/madina-mall-floor-second.jpg"
           },
           {
             id: "amenities",
@@ -725,11 +744,11 @@
         faqs: [
           {
             q: "What is the payment plan duration?",
-            a: "36 months. Booking 17.5%, confirmation 17.5%, 1% monthly, 4% half-yearly (six times), 5% on possession."
+            a: "36 months. Apartments 01-20: 15% booking, 15% confirmation, 1% monthly for 36 months, 4.5% half-yearly, 7% on possession. Apartments 1A-18A: 17.5% booking, 17.5% confirmation, 1% monthly, 4% half-yearly, 5% on possession. Shops: ground and 1st floor split by shop type, 2nd floor 15% booking, 15% confirmation, 1% monthly, 6% half-yearly, 4% possession. Some ground shops are full payment only."
           },
           {
             q: "Which apartment types are available?",
-            a: "Studios, one-beds, two-beds and three-beds. Layouts and interior images are shown here for the studio, one-bed and two-bed; three-bed drawings are provided at booking."
+            a: "Studios 305 to 380 sq. ft., one-beds 485 to 590 sq. ft., two-beds 950 to 1,100 sq. ft. and three-beds 1,175 sq. ft. Layouts and interior images are shown here for the studio, one-bed and two-bed; three-bed drawings are provided at booking."
           },
           {
             q: "Is the payment schedule linked to rates?",
@@ -740,7 +759,7 @@
             a: "WhatsApp 0312 4455477 or call the same number. Madina will send availability and the written schedule."
           }
         ],
-        mapsQuery: "Madina Mall and Residency Bahria Town Lahore"
+        mapsQuery: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore"
       }
     }
   ];

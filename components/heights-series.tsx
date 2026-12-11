@@ -23,7 +23,7 @@ const ITEMS: SeriesItem[] = [
     order: 7,
     kind: "available",
     title: "Madina Mall & Residency",
-    meta: "36 months · Bahria Town",
+    meta: "36 months · Bahria Orchard",
     description:
       "Mixed-use mall and residences — studio to three-bed, premium retail, owned on a 36-month plan.",
     image: "/images/madina-mall-featured.jpg",
@@ -175,7 +175,7 @@ export function HeightsSeries() {
               <span className="block">&amp; Residency</span>
             </h1>
             <p className="mt-4 max-w-md text-base leading-relaxed text-[#f2e6d6] sm:text-lg">
-              The newest chapter in the Heights story — premium retail and residences in Bahria Town, on a 36-month plan.
+              The newest chapter in the Heights story, premium retail and residences in Bahria Orchard, on a 36-month plan.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a

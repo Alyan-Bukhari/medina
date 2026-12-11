@@ -368,7 +368,7 @@
       '<div class="unit-card-head"><h3>' +
       esc(unit.name) +
       "</h3>" +
-      (unit.area > 0 ? "<p>~" + unit.area + " sq. ft.</p>" : "") +
+      (unit.area ? "<p>~" + unit.area + " sq. ft.</p>" : "") +
       "</div>" +
       priceBlock +
       "<p>" +

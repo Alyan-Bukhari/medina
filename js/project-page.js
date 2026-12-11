@@ -214,8 +214,9 @@
         .join("");
     }
 
+    if (project.id === "upcoming") document.body.classList.add("show-gallery");
     const galleryTrack = document.getElementById("p-gallery-track");
-    if (galleryTrack && !useDossier && project.gallery) {
+    if (galleryTrack && project.gallery) {
       galleryTrack.innerHTML = project.gallery
         .map(
           (img, i) =>

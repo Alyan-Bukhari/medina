@@ -3778,6 +3778,10 @@ body.is-dossier .gallery {
   display: none;
 }
 
+body.is-dossier.show-gallery .gallery {
+  display: block;
+}
+
 .dossier-nav {
   position: sticky;
   top: var(--header-h);

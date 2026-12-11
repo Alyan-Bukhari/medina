@@ -152,12 +152,12 @@ const PROJECT_PAGES = [
     id: "upcoming",
     name: "Madina Mall & Residency",
     status: "Live",
-    location: "Bahria Town, Lahore",
+    location: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore",
     type: "36 months instalment",
     overview:
-      "Explore Madina Mall & Residency in Bahria Town Lahore. View apartment layouts, retail spaces, amenities and project photographs, and enquire about payment plans.",
+      "Explore Madina Mall & Residency in Bahria Orchard, Lahore. View apartment layouts, retail spaces, amenities and project photographs, and enquire about payment plans.",
     image: "images/madina-mall-featured.jpg",
-    address: "Bahria Town, Lahore"
+    address: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore"
   }
 ];
 
