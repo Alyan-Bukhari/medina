@@ -481,8 +481,7 @@
       facts: [
         { label: "Status", value: "Live" },
         { label: "Installment", value: "36 months" },
-        { label: "Residences", value: "Studio, 1 bed, 2 bed, 3 bed" },
-        { label: "Shops", value: "Ground to 2nd floor, Rs 5,236,000-63,283,000" }
+        { label: "Residences", value: "Studio, 1 bed, 2 bed, 3 bed" }
       ],
       tags: ["Luxury Suites", "Premium Retail", "Apartment layouts"],
       gallery: [
@@ -620,8 +619,7 @@
         stats: [
           { label: "Installment", value: "36 months" },
           { label: "Unit types", value: "Studio / 1 Bed / 2 Bed / 3 Bed" },
-          { label: "Status", value: "Now booking" },
-          { label: "Shops", value: "Ground to 2nd floor, Rs 5,236,000-63,283,000" }
+          { label: "Status", value: "Now booking" }
         ],
         rate: null,
         months: 36,
@@ -673,16 +671,6 @@
           }
         ],
         floors: [
-          {
-            id: "basement",
-            name: "Basement",
-            desc: "27 numbered shops along wide corridors, plus parking and water tanks.",
-            units: "27 shops",
-            sizes: "See blueprint",
-            rate: null,
-            use: "Parking & services",
-            image: "images/madina-mall-floor-basement.jpg"
-          },
           {
             id: "ground",
             name: "Ground",
