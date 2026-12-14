@@ -12,7 +12,7 @@
     if (el) el.textContent = value;
   }
 
-  /** Brand lines that replace the Madina Developer wordmark. */
+  /** Per-project nav highlighting; the header logo stays Madina Developer on every page. */
   const PROJECT_BRANDS = {
     "upcoming": { main: "Madina Mall", sub: "& Residency", href: "https://www.madinamallandresidency.com/", activeMatch: href => href.includes("madinamallandresidency.com") },
     "1": {
@@ -45,16 +45,6 @@
     }
 
     if (!brand) return;
-
-    const wordmark = document.querySelector(".site-header .wordmark");
-    if (wordmark) {
-      const main = wordmark.querySelector(".wordmark-main");
-      const sub = wordmark.querySelector(".wordmark-sub");
-      if (main) main.textContent = brand.main;
-      if (sub) sub.textContent = brand.sub;
-      wordmark.setAttribute("aria-label", brand.main + " " + brand.sub);
-      wordmark.setAttribute("href", brand.href);
-    }
 
     document.querySelectorAll(".nav-link").forEach((link) => {
       const href = link.getAttribute("href") || "";
