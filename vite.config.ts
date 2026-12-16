@@ -247,14 +247,14 @@ function copyStatic() {
         const pagePath = projectPath(p.id);
         const pageUrl = absUrl(pagePath);
         let html = template;
-        html = html.replace(/<title>[\s\S]*?<\/title>/, "<title>" + esc(p.name) + " | Madina Developer</title>");
+        html = html.replace(/<title>[\s\S]*?<\/title>/, "<title>" + esc(p.name) + " | Madina Developers</title>");
         html = html.replace(
           /<meta name="description" content="[^"]*">/,
           '<meta name="description" content="' + esc(p.overview) + '">'
         );
         html = html.replace(
           /<meta property="og:title" content="[^"]*">/,
-          '<meta property="og:title" content="' + esc(p.name) + ' | Madina Developer">'
+          '<meta property="og:title" content="' + esc(p.name) + ' | Madina Developers">'
         );
         html = html.replace(
           /<meta property="og:description" content="[^"]*">/,
@@ -264,7 +264,7 @@ function copyStatic() {
           html,
           {
             path: pagePath,
-            title: p.name + " | Madina Developer",
+            title: p.name + " | Madina Developers",
             description: p.overview,
             image: p.image,
             type: "website",

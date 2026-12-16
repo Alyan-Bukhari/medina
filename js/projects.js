@@ -1,5 +1,5 @@
 /**
- * Madina Developer — project data
+ * Madina Developers — project data
  * Project details supplied for the Madina portfolio.
  * Do not invent additional stats.
  */
@@ -184,7 +184,7 @@
             a: "166-B Commercial, Bahria Town, Lahore."
           },
           {
-            q: "How do I contact Madina Developer?",
+            q: "How do I contact Madina Developers?",
             a: "WhatsApp or call 0306 0002111, or email madinaheightspvtlimited@gmail.com."
           }
         ],
@@ -766,7 +766,7 @@
 
   function whatsappHref(message) {
     const text =
-      message || "Hi, I'm interested in a Madina Developer project in Lahore.";
+      message || "Hi, I'm interested in a Madina Developers project in Lahore.";
     return "https://wa.me/923060002111?text=" + encodeURIComponent(text);
   }
 

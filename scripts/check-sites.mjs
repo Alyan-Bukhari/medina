@@ -44,6 +44,6 @@ assert.equal(resolveRoute('https://madinamallandresidency.com/').url,MAIN+'/proj
 for (const file of ['index.html','projects.html','project-2.html','project-upcoming.html']) {
  const html=fs.readFileSync('dist/'+file,'utf8');
  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1])['@graph'];
- const site=graph.filter(n=>n['@type']==='WebSite');assert.equal(site.length,1);assert.equal(site[0].name,'Madina Developer');assert.ok(site[0].alternateName.includes('madinadeveloper.com'));
+ const site=graph.filter(n=>n['@type']==='WebSite');assert.equal(site.length,1);assert.equal(site[0].name,'Madina Developers');assert.ok(site[0].alternateName.includes('madinadeveloper.com'));
 }
 console.log(`PASS: ${pages.length} canonical pages, metadata, structured data, internal links, aliases, legacy routes and project-domain redirects.`);
