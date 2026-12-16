@@ -2299,6 +2299,11 @@ body.is-folio-series .folio-badge {
   font-size: 0.75rem;
 }
 
+.footer-bottom a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
