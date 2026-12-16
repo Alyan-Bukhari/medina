@@ -149,7 +149,7 @@
       " (" +
       project.status +
       "). Please share availability and the schedule.";
-    const wa = RT.whatsappHref ? RT.whatsappHref(waMessage) : "https://wa.me/923124455477";
+    const wa = RT.whatsappHref ? RT.whatsappHref(waMessage) : "https://wa.me/923060002111";
     const waLink = document.getElementById("p-wa");
     if (waLink) waLink.href = wa;
     const floatWa = document.getElementById("p-float-wa");

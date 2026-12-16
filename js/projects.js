@@ -185,7 +185,7 @@
           },
           {
             q: "How do I contact Madina Developer?",
-            a: "WhatsApp or call 0312 4455477, or email madinaheightspvtlimited@gmail.com."
+            a: "WhatsApp or call 0306 0002111, or email madinaheightspvtlimited@gmail.com."
           }
         ],
         mapsQuery: "166-B Commercial Bahria Town Lahore"
@@ -744,7 +744,7 @@
           },
           {
             q: "How do I book?",
-            a: "WhatsApp 0312 4455477 or call the same number. Madina will send availability and the written schedule."
+            a: "WhatsApp 0306 0002111 or call the same number. Madina will send availability and the written schedule."
           }
         ],
         mapsQuery: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore"
@@ -767,7 +767,7 @@
   function whatsappHref(message) {
     const text =
       message || "Hi, I'm interested in a Madina Developer project in Lahore.";
-    return "https://wa.me/923124455477?text=" + encodeURIComponent(text);
+    return "https://wa.me/923060002111?text=" + encodeURIComponent(text);
   }
 
   global.RT = global.RT || {};

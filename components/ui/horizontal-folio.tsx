@@ -363,7 +363,7 @@ export default function HorizontalFolio({
                   <div>
                     <dt>Phone</dt>
                     <dd>
-                      <a href="tel:03124455477">0312 4455477</a>
+                      <a href="tel:03060002111">0306 0002111</a>
                     </dd>
                   </div>
                   <div>
@@ -379,7 +379,7 @@ export default function HorizontalFolio({
                 </dl>
                 <a
                   className="hf-end-wa"
-                  href="https://wa.me/923124455477?text=Hi%2C%20I%27m%20interested%20in%20a%20Madina%20project."
+                  href="https://wa.me/923060002111?text=Hi%2C%20I%27m%20interested%20in%20a%20Madina%20project."
                   target="_blank"
                   rel="noopener noreferrer"
                 >

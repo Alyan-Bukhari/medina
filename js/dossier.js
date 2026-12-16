@@ -153,11 +153,11 @@
       faqs: [
         {
           q: "How can I get current prices?",
-          a: "WhatsApp or call 0312 4455477 for the issued schedule for " + project.name + "."
+          a: "WhatsApp or call 0306 0002111 for the issued schedule for " + project.name + "."
         },
         {
           q: "How do I visit?",
-          a: "Call or WhatsApp 0312 4455477. Address: " + (project.address || project.location) + "."
+          a: "Call or WhatsApp 0306 0002111. Address: " + (project.address || project.location) + "."
         }
       ],
       mapsQuery: project.address || project.location
@@ -272,7 +272,7 @@
     const wa =
       global.RT && typeof RT.whatsappHref === "function"
         ? RT.whatsappHref(waMsg)
-        : "https://wa.me/923124455477?text=" + encodeURIComponent(waMsg);
+        : "https://wa.me/923060002111?text=" + encodeURIComponent(waMsg);
 
     if (hasVideos) {
       return (
@@ -298,7 +298,7 @@
 
     const secondBtn = soldOut
       ? '<a class="btn btn-outline" href="/projects/madina-mall-residency/">View available projects</a>'
-      : '<a class="btn btn-outline" href="tel:03124455477">Call 0312 4455477</a>';
+      : '<a class="btn btn-outline" href="tel:03060002111">Call 0306 0002111</a>';
 
     return (
       '<section class="dossier-block" id="videos"><div class="wrap dossier-videos-wrap' +
@@ -563,7 +563,7 @@
                       (projectName || "Madina Mall & Residency") +
                       "."
                   )
-                : "https://wa.me/923124455477"
+                : "https://wa.me/923060002111"
             ) +
             '" target="_blank" rel="noopener noreferrer">View schedule →</a></span>'
           );
@@ -696,7 +696,7 @@
               project.name +
               ". Please share current booking options."
           )
-        : "https://wa.me/923124455477";
+        : "https://wa.me/923060002111";
 
     return (
       archiveNavHtml({ showVideos: showVideos }) +
