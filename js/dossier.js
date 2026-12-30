@@ -174,12 +174,12 @@
     return hasLivePayment(project);
   }
 
-  function navHtml(hasCommercial, showPayment, showVideos) {
+  function navHtml(hasCommercial, showPayment, showVideos, floorsLabel) {
     const links = [
       ["overview", "Overview"],
       ["residences", "Homes & Floor Plans"]
     ];
-    if (hasCommercial) links.push(["commercial", "Commercial"]);
+    if (hasCommercial) links.push(["commercial", floorsLabel || "Commercial"]);
     if (showPayment) links.push(["plans", "Payment"]);
     links.push(["amenities", "Amenities"]);
     if (showVideos !== false) links.push(["videos", "Videos"]);
@@ -865,7 +865,7 @@
     }
 
     return (
-      navHtml(hasCommercial, showPayment, showVideos) +
+      navHtml(hasCommercial, showPayment, showVideos, d.floorsNav) +
       (sample && showPayment
         ? '<p class="dossier-banner wrap">Sample figures for this page — not a published Madina schedule. WhatsApp for issued drawings.</p>'
         : "") +
@@ -896,7 +896,9 @@
       "</h2>" +
       (sample
         ? "<p class=\"dossier-note\">Dummy layouts for this project — WhatsApp for issued drawings.</p>"
-        : "<p class=\"dossier-note\">Photos from the delivered building. Ask Madina for related inventory still booking.</p>") +
+        : d.homesNote
+          ? '<p class="dossier-note">' + esc(d.homesNote) + "</p>"
+          : "<p class=\"dossier-note\">Photos from the delivered building. Ask Madina for related inventory still booking.</p>") +
       '<div class="unit-grid">' +
       d.units.map(function (u) {
         return unitCard(u, showPayment ? rate : 0, months, sample, showPayment);
@@ -904,8 +906,10 @@
       "</div></div></section>" +
       (hasCommercial
         ? '<section class="dossier-block" id="commercial"><div class="wrap">' +
-          kicker("Commercial") +
-          '<h2 class="display display-emphasis">Shops on every level.</h2>' +
+          kicker(esc(d.floorsNav || "Commercial")) +
+          '<h2 class="display display-emphasis">' +
+          esc(d.floorsTitle || "Shops on every level.") +
+          "</h2>" +
           '<div class="floor-tabs" role="tablist">' +
           floorTabs +
           "</div>" +

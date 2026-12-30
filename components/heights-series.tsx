@@ -26,7 +26,7 @@ const ITEMS: SeriesItem[] = [
     meta: "36 months · Bahria Orchard",
     description:
       "Mixed-use mall and residences — studio to three-bed, premium retail, owned on a 36-month plan.",
-    image: "/images/madina-mall-featured.jpg",
+    image: "/images/madina-mall/elevation-card.jpg",
     href: "/projects/madina-mall-residency/",
     badge: "Live",
     badgeKind: "live",

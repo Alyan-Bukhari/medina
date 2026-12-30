@@ -128,7 +128,7 @@
         video.pause();
         return;
       }
-      // The hero video is the heaviest asset on the page (about 1 MB). Keep it
+      // The hero video is the heaviest asset on the page (about 4 MB, 1.5 MB on phones). Keep it
       // out of the critical load path: start it only once the page has loaded
       // and the main thread is idle, so it never competes with the hero image,
       // fonts or first paint. The poster image shows until playback begins.
@@ -136,7 +136,8 @@
       if (srcEl) {
         const loadVideo = () => {
           if (!srcEl.dataset.src) return;
-          srcEl.src = srcEl.dataset.src;
+          const small = srcEl.dataset.srcMobile && window.matchMedia("(max-width: 700px)").matches;
+          srcEl.src = small ? srcEl.dataset.srcMobile : srcEl.dataset.src;
           srcEl.removeAttribute("data-src");
           video.load();
           video.play().catch(() => {});
@@ -371,10 +372,13 @@
   }
 
   function initParallax() {
+    // The hero film must play even if the animation library fails to load.
+    const hasHeroVideo = !!$(".hero-video");
+    if (hasHeroVideo) initHeroParallax();
     if (typeof gsap === "undefined" || typeof ScrollTrigger === "undefined") return;
     gsap.registerPlugin(ScrollTrigger);
 
-    initHeroParallax();
+    if (!hasHeroVideo) initHeroParallax();
     document.querySelector(".work")?.classList.add("is-native-scroll");
     initSlideMask();
     initRail();

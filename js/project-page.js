@@ -87,6 +87,7 @@
       heroImg.src = project.image;
       heroImg.alt = project.name + ", " + project.location;
     }
+    if (heroSection) heroSection.classList.toggle("is-portrait-media", !!project.portraitHero);
     if (heroVideo && heroSection) {
       const heroClip =
         (Array.isArray(project.videos) && project.videos[0]) ||
@@ -99,7 +100,10 @@
 
       if (heroClip && heroClip.src && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
         const poster = heroClip.poster || project.image;
-        const src = heroClip.src;
+        const src =
+          heroClip.srcMobile && window.matchMedia("(max-width: 700px)").matches
+            ? heroClip.srcMobile
+            : heroClip.src;
         heroVideo.poster = poster;
         heroVideo.innerHTML =
           '<source src="' + src + '" type="video/mp4">';

@@ -31,7 +31,7 @@
   <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="css/styles.css?v=hp5">
+  <link rel="stylesheet" href="css/styles.css?v=mmr2">
   <meta name="google-site-verification" content="vi6xpaYe_A13hcvNX-PWjzKYfpZBEYLYL7CtfEJDNl0">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-W6N80QP68G"></script>
@@ -76,7 +76,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="hero">
+    <section class="hero is-portrait-media" id="hero">
       <div class="hero-media">
         <video
           class="hero-video"
@@ -84,19 +84,19 @@
           loop
           playsinline
           preload="metadata"
-          poster="images/hero-1920.jpg"
+          poster="images/madina-mall/elevation-hero-poster.jpg"
           aria-hidden="true"
         >
-          <source data-src="images/hero.mp4" type="video/mp4">
+          <source data-src="images/madina-mall/elevation-hero.mp4" data-src-mobile="images/madina-mall/elevation-hero-mobile.mp4" type="video/mp4">
         </video>
         <img
           class="hero-fallback"
-          src="images/hero-1920.jpg"
-          srcset="images/hero.jpg 1024w, images/hero-1920.jpg 1920w"
-          sizes="100vw"
-          width="1920"
-          height="1080"
-          alt="Madina Mall & Residency, a Madina development in Bahria Orchard, Lahore"
+          src="images/madina-mall/elevation-hero-poster.jpg"
+          srcset="images/madina-mall/elevation-hero-poster-720.jpg 720w, images/madina-mall/elevation-hero-poster.jpg 1080w"
+          sizes="(max-aspect-ratio: 10 / 11) 100vw, 60vw"
+          width="1080"
+          height="1440"
+          alt="New elevation of Madina Mall & Residency, a Madina development in Bahria Orchard, Lahore"
           decoding="async"
           fetchpriority="high"
         >
@@ -123,7 +123,7 @@
           <p>Our commitment to transparency, customer satisfaction, and high development standards drives us to create valuable property opportunities for homeowners and investors across Lahore.</p>
           <p><a class="btn" href="/about-us/">Learn More About Us</a></p>
         </div>
-        <figure class="hp-figure"><img src="images/madina-mall-exterior-front.jpg" alt="Madina Mall &amp; Residency exterior, Bahria Orchard, Lahore" width="1186" height="666" loading="lazy" decoding="async"></figure>
+        <figure class="hp-figure"><img src="images/madina-mall/elevation-dusk.jpg" alt="Madina Mall &amp; Residency exterior, Bahria Orchard, Lahore" width="1920" height="1440" loading="lazy" decoding="async"></figure>
       </div>
     </section>
 
@@ -134,7 +134,7 @@
     <section class="portfolio" id="projects" aria-label="Projects">
       <div class="wrap project-showcase"><header><p class="eyebrow">The Madina portfolio</p><h2 class="display">Our Projects <em>in Lahore.</em></h2><p>Explore our developments by location and property type. Open a project for photographs, layouts and enquiry options.</p></header><div class="folio-grid"><a class="folio-card" data-kind="available" data-project-id="upcoming" data-series="madina" data-series-order="7" href="/projects/madina-mall-residency/">
           <div class="folio-card-media">
-            <img src="images/madina-mall-featured.jpg" alt="Madina Mall &amp; Residency, Bahria Orchard, Lahore" width="963" height="1024" decoding="async" loading="lazy">
+            <img src="images/madina-mall/elevation-card.jpg" alt="Madina Mall &amp; Residency, Bahria Orchard, Lahore" width="1080" height="1350" decoding="async" loading="lazy">
             <span class="folio-badge is-live"><i></i>Live</span>
           </div>
           <div class="folio-card-body">
@@ -410,10 +410,10 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
 
-  <script defer src="js/projects.js?v=brand1"></script>
+  <script defer src="js/projects.js?v=mmr2"></script>
   <script defer src="js/tour.js?v=h4tour5"></script>
 
-  <script defer src="js/main.js?v=spotlight-pin2"></script>
+  <script defer src="js/main.js?v=mmr2-pin2"></script>
   <script defer src="js/chat.js?v=brand1"></script>
 
   <script type="module" src="/src/analytics-mount.tsx"></script>
