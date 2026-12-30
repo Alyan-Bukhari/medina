@@ -5709,3 +5709,54 @@ html { scroll-padding-top: 100px; }
 .ab-hero h1, .ab-banner h2 { margin-top: 0.4rem; }
 .hp-stat-grid { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 560px) { .hp-stat-grid { grid-template-columns: repeat(2, 1fr); } }
+
+/* ===== Portrait hero media (Madina Mall elevation film) =====
+ * The film is 1080px wide and portrait. Stretched across a wide screen it would be
+ * enlarged and lose the roofline, so it sits at its own scale on the right and
+ * melts into the dark ground behind the text. */
+.hero.is-portrait-media,
+.page-hero.is-portrait-media { background: radial-gradient(90% 120% at 70% 60%, #4a2f27 0%, #2a1c19 48%, #1c1512 100%); }
+@media (min-aspect-ratio: 10 / 11) {
+  .is-portrait-media .hero-media,
+  .is-portrait-media .page-hero-media {
+    left: auto;
+    width: 58%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.22) 14%, #000 34%);
+    mask-image: linear-gradient(90deg, transparent 0, rgba(0, 0, 0, 0.22) 14%, #000 34%);
+  }
+  .page-hero.is-portrait-media { min-height: 88vh; }
+  .is-portrait-media .page-hero-media { width: 56%; }
+  .is-portrait-media .hero-media video,
+  .is-portrait-media .hero-media img,
+  .is-portrait-media .page-hero-video,
+  .page-hero.is-portrait-media img { object-position: center 45%; }
+  .is-portrait-media .hero-veil,
+  .is-portrait-media .page-hero-veil {
+    background: linear-gradient(180deg, rgba(28, 21, 18, 0.62) 0%, rgba(28, 21, 18, 0) 26%, rgba(28, 21, 18, 0) 72%, rgba(28, 21, 18, 0.45) 100%);
+  }
+  .is-portrait-media .hero-lockup { max-width: min(35rem, 48%); }
+  .is-portrait-media .hero-scroll { display: none; }
+  .is-portrait-media .page-hero-loc { max-width: 40%; line-height: 1.7; }
+}
+@media (min-aspect-ratio: 10 / 11) and (max-width: 1200px) {
+  .is-portrait-media .hero-media { width: 54%; }
+  .is-portrait-media .hero-logo { font-size: clamp(2.6rem, 6.2vw, 4.6rem); }
+  .is-portrait-media .hero-logo-sub { letter-spacing: 0.24em; line-height: 1.5; }
+}
+@media (max-aspect-ratio: 10 / 11) {
+  .is-portrait-media .hero-media,
+  .is-portrait-media .hero-veil,
+  .is-portrait-media .page-hero-media,
+  .is-portrait-media .page-hero-veil { aspect-ratio: 4 / 5; max-height: 66svh; }
+  .is-portrait-media .hero-media video,
+  .is-portrait-media .hero-media img,
+  .is-portrait-media .page-hero-video,
+  .page-hero.is-portrait-media img { object-position: center 60%; }
+  .is-portrait-media .hero-veil { background: linear-gradient(180deg, rgba(28, 16, 14, 0.5) 0%, rgba(28, 16, 14, 0) 34%, rgba(42, 28, 25, 0) 74%, #2a1c19 100%); }
+  .is-portrait-media .hero-lockup { padding-top: 0.75rem; }
+}
+/* Six floor tabs: scroll sideways on phones instead of squeezing. */
+@media (max-width: 700px) {
+  .floor-tabs { flex-wrap: nowrap; overflow-x: auto; }
+  .floor-tab { flex: 0 0 auto; white-space: nowrap; }
+}

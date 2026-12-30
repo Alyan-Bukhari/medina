@@ -19,7 +19,7 @@ const DEFAULT_ITEMS: StackItem[] = [
   { src: "/images/project-7.jpg", title: "Madina Silver Heights", caption: "Sold Out", href: "/projects/madina-silver-heights/" },
   { src: "/images/madina-homes/page-1.jpg", title: "Madina Homes", caption: "Sold Out", href: "/projects/madina-homes/" },
   {
-    src: "/images/madina-mall-featured.jpg",
+    src: "/images/madina-mall/elevation-card.jpg",
     title: "Madina Mall & Residency",
     caption: "Live",
     href: "/projects/madina-mall-residency/",

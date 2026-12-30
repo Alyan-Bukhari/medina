@@ -469,15 +469,16 @@
       address: "Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore",
       status: "LIVE",
       filter: "available",
-      image: "images/madina-mall-featured.jpg",
+      image: "images/madina-mall/elevation-card.jpg",
       shot: "Evening elevation",
-      type: "Luxury Mixed Use",
+      portraitHero: true,
+      type: "Shops, Offices & Apartments",
       area: null,
       floors: null,
       completion: null,
       timeline: "Now live",
       overview:
-        "Explore Madina Mall & Residency in Bahria Orchard, Lahore. View apartment layouts, retail spaces, amenities and project photographs, and enquire about payment plans.",
+        "Explore Madina Mall & Residency in Bahria Orchard, Lahore. See the new elevation, updated floor plans for every level, apartment layouts and amenities, and enquire about payment plans.",
       facts: [
         { label: "Status", value: "Live" },
         { label: "Installment", value: "36 months" },
@@ -485,11 +486,9 @@
       ],
       tags: ["Luxury Suites", "Premium Retail", "Apartment layouts"],
       gallery: [
-        { src: "images/madina-mall-featured.jpg", alt: "Madina Mall & Residency exterior" },
-        { src: "images/madina-mall-exterior-2.jpg", alt: "Madina Mall exterior view" },
-        { src: "images/madina-mall-exterior-front.jpg", alt: "Madina Mall & Residency front exterior view" },
-        { src: "images/madina-mall-exterior-angle.jpg", alt: "Madina Mall & Residency exterior, front angle view" },
-        { src: "images/madina-mall-exterior-side.jpg", alt: "Madina Mall & Residency exterior, side view" },
+        { src: "images/madina-mall/elevation-dusk.jpg", alt: "Madina Mall & Residency elevation, night view with both entrances" },
+        { src: "images/madina-mall/elevation-card.jpg", alt: "Madina Mall & Residency new elevation at dusk" },
+        { src: "images/madina-mall/elevation-entrance.jpg", alt: "Madina Mall & Residency main entrance" },
         { src: "images/mmr-retail.jpg", alt: "Premium retail interiors" },
         { src: "images/mmr-foodcourt.jpg", alt: "Food court" },
         { src: "images/mmr-pool.jpg", alt: "Swimming pool" },
@@ -497,9 +496,9 @@
         { src: "images/mmr-spa.jpg", alt: "Sauna and spa" },
         { src: "images/mmr-lounge.jpg", alt: "Roof lounge" },
         { src: "images/mmr-jacuzzi.jpg", alt: "Sky jacuzzi" },
-        { src: "images/mmr-studio.jpg", alt: "Studio apartment render" },
-        { src: "images/mmr-1bed.jpg", alt: "One-bed apartment render" },
-        { src: "images/mmr-2bed.jpg", alt: "Two-bed apartment render" }
+        { src: "images/units/studio/photo-01.jpg", alt: "Studio apartment render" },
+        { src: "images/units/1-bed/photo-04.jpg", alt: "One-bed apartment render" },
+        { src: "images/units/2-bed/photo-03.jpg", alt: "Two-bed apartment render" }
       ],
       amenityGroups: [
         {
@@ -558,8 +557,8 @@
         { name: "Ground Floor", use: "Premium Retail" },
         { name: "1st Floor", use: "Brands & Commercial" },
         { name: "2nd Floor", use: "Fashion & Lifestyle" },
-        { name: "Food Court", use: "Culinary Hub" },
-        { name: "Typical Floors", use: "Luxury Residences" }
+        { name: "Food Court (3rd Floor)", use: "Culinary Hub" },
+        { name: "4th, 5th & 6th Floors", use: "Luxury Residences" }
       ],
       paymentPlans: [
         {
@@ -593,15 +592,21 @@
         "Applicable category charges will be added."
       ],
       floorPlanImages: [
-        { src: "images/madina-mall-floor-index.jpg", alt: "Floor plan overview" },
-        { src: "images/madina-mall-floor-ground.jpg", alt: "Ground floor plan" },
-        { src: "images/madina-mall-floor-first.jpg", alt: "1st floor plan" },
-        { src: "images/madina-mall-floor-second.jpg", alt: "2nd floor plan" },
-        { src: "images/madina-mall-floor-apartment.jpg", alt: "Apartment floor plan" },
-        { src: "images/madina-mall-floor-amenities.jpg", alt: "Amenities floor plan" },
-        { src: "images/madina-mall-floor-basement.jpg", alt: "Basement floor plan" }
+        { src: "images/madina-mall/plan-ground.jpg", alt: "Ground floor plan" },
+        { src: "images/madina-mall/plan-first.jpg", alt: "1st floor plan" },
+        { src: "images/madina-mall/plan-second.jpg", alt: "2nd floor plan" },
+        { src: "images/madina-mall/plan-food-court.jpg", alt: "Food court plan" },
+        { src: "images/madina-mall/plan-apartments.jpg", alt: "4th, 5th and 6th floor apartment plan" },
+        { src: "images/madina-mall/plan-amenities.jpg", alt: "Amenities floor plan" }
       ],
       videos: [
+        {
+          src: "images/madina-mall/elevation-hero.mp4",
+          srcMobile: "images/madina-mall/elevation-hero-mobile.mp4",
+          poster: "images/madina-mall/elevation-hero-poster.jpg",
+          title: "Madina Mall & Residency elevation",
+          note: "New elevation walkthrough"
+        },
         {
           src: "images/madina-mall/videos/drone.mp4",
           poster: "images/madina-mall/videos/drone-poster.jpg",
@@ -611,10 +616,13 @@
       ],
       dossier: {
         copy:
-          "Madina Mall & Residency combines street-level shops, apartments above and a shared amenity deck at Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore. Choose a studio, one-, two- or three-bed home on a 36-month plan, with the schedule given in writing when you book.",
-        hero: "images/hero-1920.jpg",
-        locImage: "images/madina-mall-exterior-2.jpg",
-        caption: "Madina Mall & Residency at dusk",
+          "Madina Mall & Residency brings shops, offices and apartments into one building, with two double-height entrances, a food court level and a shared amenity deck, at Plot # 30 Orchard, near Gate # 1, Bahria Orchard Northern District, Bahria Orchard, Lahore. Choose a studio, one-, two- or three-bed home on a 36-month plan, with the schedule given in writing when you book.",
+        hero: "images/madina-mall/elevation-dusk.jpg",
+        locImage: "images/madina-mall/elevation-entrance.jpg",
+        caption: "The new Madina Mall & Residency elevation",
+        floorsNav: "Floor plans",
+        floorsTitle: "Every floor, level by level.",
+        homesNote: "Interior renders for each layout. Apartments are on the 4th, 5th and 6th floors.",
         imageKind: "Render",
         stats: [
           { label: "Installment", value: "36 months" },
@@ -628,8 +636,8 @@
             id: "studio",
             name: "Studio",
             area: "305-380",
-            blurb: "Studios run 305 to 380 sq. ft. at Rs 15,500 per sq. ft. Living area, kitchenette and bathroom in one efficient layout.",
-            hero: "images/mmr-studio.jpg",
+            blurb: "Studios run 305 to 380 sq. ft. at Rs 15,500 per sq. ft. An open layout with a modern kitchenette, one bathroom, a living area and built-in storage. Nine studios per apartment floor.",
+            hero: "images/units/studio/photo-01.jpg",
             plan: "images/units/studio/floorplan.jpg",
             gallery: unitPhotos("studio", "Studio apartment"),
             tour: unitTour("studio", "Studio", [
@@ -642,8 +650,8 @@
             id: "1bed",
             name: "1 Bed",
             area: "485-590",
-            blurb: "One-bed apartments run 485 to 590 sq. ft. at Rs 15,500 to 17,825 per sq. ft. A separate bedroom with an open-plan living and kitchen area. Our most popular layout.",
-            hero: "images/mmr-1bed.jpg",
+            blurb: "One-bed apartments run 485 to 590 sq. ft. at Rs 15,500 to 17,825 per sq. ft. A separate bedroom with an open-plan living and kitchen area. Our most popular layout, with 25 per apartment floor.",
+            hero: "images/units/1-bed/photo-04.jpg",
             plan: "images/units/1-bed/floorplan.jpg",
             gallery: unitPhotos("1-bed", "One-bed apartment"),
             tour: unitTour("1-bed", "1 Bed", [
@@ -657,8 +665,8 @@
             id: "2bed",
             name: "2 Bed",
             area: "950-1,100",
-            blurb: "Two-bed apartments run 950 to 1,100 sq. ft. at Rs 17,825 per sq. ft. Two bedrooms, a family lounge and a terrace, sized for families in Bahria Orchard.",
-            hero: "images/mmr-2bed.jpg",
+            blurb: "Two-bed apartments run 950 to 1,100 sq. ft. at Rs 17,825 per sq. ft. Two bedrooms, a family lounge and a terrace, sized for families in Bahria Orchard. Three per apartment floor.",
+            hero: "images/units/2-bed/photo-03.jpg",
             plan: "images/units/2-bed/floorplan.jpg",
             gallery: unitPhotos("2-bed", "Two-bed apartment"),
             tour: unitTour("2-bed", "2 Bed", [
@@ -674,42 +682,62 @@
           {
             id: "ground",
             name: "Ground",
-            desc: "21 shops around the central escalators on the main retail level.",
-            units: "21 shops",
+            desc: "The main retail level. Two double-height entrance lobbies lead to a central seating area, escalators and lifts, with larger shops along the front.",
+            units: "34 shops",
             sizes: "250-1,046 sq ft",
             rate: "Rs 55,000-63,250 per sq ft",
             use: "Premium retail",
-            image: "images/madina-mall-floor-ground.jpg"
+            image: "images/madina-mall/plan-ground.jpg"
           },
           {
             id: "first",
             name: "1st Floor",
-            desc: "Brand outlets and commercial suites on the upper retail level.",
-            units: "25 shops",
+            desc: "Brand outlets and commercial units around the atrium, overlooking the entrance lobbies below.",
+            units: "46 shops",
             sizes: "215-745 sq ft",
             rate: "Rs 34,000-39,100 per sq ft",
             use: "Brands & commercial",
-            image: "images/madina-mall-floor-first.jpg"
+            image: "images/madina-mall/plan-first.jpg"
           },
           {
             id: "second",
             name: "2nd Floor",
-            desc: "Fashion and lifestyle shops on the same layout at a lower rate.",
-            units: "25 shops",
+            desc: "Fashion and lifestyle shops around the same atrium, at a lower rate than the floors below.",
+            units: "46 shops",
             sizes: "170-400 sq ft",
             rate: "Rs 28,000-32,200 per sq ft",
             use: "Fashion & lifestyle",
-            image: "images/madina-mall-floor-second.jpg"
+            image: "images/madina-mall/plan-second.jpg"
+          },
+          {
+            id: "food-court",
+            name: "Food Court",
+            desc: "Fourteen food outlets around shared indoor seating, with an outdoor seating terrace along the front.",
+            units: "14 outlets",
+            sizes: "321-573 sq ft",
+            rate: null,
+            use: "Food & dining",
+            image: "images/madina-mall/plan-food-court.jpg"
+          },
+          {
+            id: "apartments",
+            name: "4th-6th Floors",
+            desc: "One apartment layout repeated on the 4th, 5th and 6th floors: 9 studios, 25 one-beds, 3 two-beds and 1 three-bed on each.",
+            units: "38 per floor",
+            sizes: "305-1,175 sq ft",
+            rate: null,
+            use: "Apartments",
+            image: "images/madina-mall/plan-apartments.jpg"
           },
           {
             id: "amenities",
             name: "Amenities",
-            desc: "A residents' amenity deck with a pool, paddle court, gym and lounge.",
+            desc: "The amenity level: swimming pool with jacuzzi, paddle court, gym and snooker area.",
             units: "Deck",
             sizes: "Pool · paddle · gym",
             rate: null,
             use: "Residents’ amenities",
-            image: "images/madina-mall-floor-amenities.jpg"
+            image: "images/madina-mall/plan-amenities.jpg"
           }
         ],
         amenityShots: [
@@ -724,6 +752,11 @@
         ],
         updates: [
           {
+            title: "New elevation and floor plans",
+            note: "December 2026",
+            body: "The building's new elevation is out, along with updated plans for the retail floors, food court, apartment floors and amenity level."
+          },
+          {
             title: "Now live",
             note: "Booking open",
             body: "Bookings are open at Madina Mall & Residency. WhatsApp us for the latest schedule, available units and a site visit."
@@ -737,6 +770,10 @@
           {
             q: "Which apartment types are available?",
             a: "Studios 305 to 380 sq. ft., one-beds 485 to 590 sq. ft., two-beds 950 to 1,100 sq. ft. and three-beds 1,175 sq. ft. Layouts and interior images are shown here for the studio, one-bed and two-bed; three-bed drawings are provided at booking."
+          },
+          {
+            q: "Which floors are the shops and apartments on?",
+            a: "Shops are on the ground, 1st and 2nd floors, with the food court above them. Apartments are on the 4th, 5th and 6th floors, 38 on each. The basement is for parking and services."
           },
           {
             q: "Is the payment schedule linked to rates?",

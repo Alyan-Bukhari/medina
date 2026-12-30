@@ -350,7 +350,7 @@ export default function HorizontalFolio({
               />
               <img
                 className="hf-end-inset"
-                src="/images/madina-mall-featured.jpg"
+                src="/images/madina-mall/elevation-card.jpg"
                 alt=""
                 aria-hidden="true"
                 loading="lazy"
