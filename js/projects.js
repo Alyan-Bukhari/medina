@@ -471,7 +471,6 @@
       filter: "available",
       image: "images/madina-mall/elevation-card.jpg",
       shot: "Evening elevation",
-      portraitHero: true,
       type: "Shops, Offices & Apartments",
       area: null,
       floors: null,
@@ -600,13 +599,6 @@
         { src: "images/madina-mall/plan-amenities.jpg", alt: "Amenities floor plan" }
       ],
       videos: [
-        {
-          src: "images/madina-mall/elevation-hero.mp4",
-          srcMobile: "images/madina-mall/elevation-hero-mobile.mp4",
-          poster: "images/madina-mall/elevation-hero-poster.jpg",
-          title: "Madina Mall & Residency elevation",
-          note: "New elevation walkthrough"
-        },
         {
           src: "images/madina-mall/videos/drone.mp4",
           poster: "images/madina-mall/videos/drone-poster.jpg",
