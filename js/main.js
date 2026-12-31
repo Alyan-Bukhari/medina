@@ -737,7 +737,7 @@
     initHeader();
     document.documentElement.classList.remove("intro-pending");
     $("#intro-splash")?.remove();
-    (() => {
+    const start = () => {
       const lenis = null;
       window.RT = window.RT || {};
       window.RT.lenis = lenis;
@@ -761,7 +761,10 @@
       initTabs();
       initLightbox();
       initNewsletter();
-    })();
+    };
+    // The homepage loads the animation library separately on wide screens; wait for it there.
+    if (window.mdLibs) Promise.all(window.mdLibs).then(start);
+    else start();
   });
 
   function initLightbox() {
