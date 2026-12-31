@@ -27,15 +27,26 @@
   <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="css/styles.css?v=mmr2">
+  <link rel="stylesheet" href="css/styles.css?v=speed1">
   <meta name="google-site-verification" content="vi6xpaYe_A13hcvNX-PWjzKYfpZBEYLYL7CtfEJDNl0">
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-W6N80QP68G"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-W6N80QP68G');
+    // Load the Google tag on first interaction, or shortly after the page has finished loading.
+    (function (w, d) {
+      var ev = ['scroll', 'pointerdown', 'touchstart', 'keydown'], done;
+      function load() {
+        if (done) return; done = 1;
+        ev.forEach(function (e) { w.removeEventListener(e, load); });
+        var s = d.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-W6N80QP68G'; d.head.appendChild(s);
+      }
+      ev.forEach(function (e) { w.addEventListener(e, load, { passive: true }); });
+      w.addEventListener('load', function () { setTimeout(load, 3000); });
+    })(window, document);
   </script>
 </head>
 <body>
@@ -235,7 +246,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
 
-  <script defer src="js/main.js?v=mmr2"></script>
+  <script defer src="js/main.js?v=speed1"></script>
   <script defer src="js/chat.js?v=brand1"></script>
 
   <script type="module" src="/src/analytics-mount.tsx"></script>
