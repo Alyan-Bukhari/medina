@@ -337,6 +337,7 @@ export default defineConfig({
         ceo: path.resolve(__dirname, "ceo.html"),
         blogs: path.resolve(__dirname, "blogs.html"),
         "blog-madina-mall-residency-lahore": path.resolve(__dirname, "blogs/madina-mall-residency-lahore.html"),
+        "blog-best-areas-to-invest-in-property-in-lahore-2027": path.resolve(__dirname, "blogs/best-areas-to-invest-in-property-in-lahore-2027.html"),
         project: path.resolve(__dirname, "project.html"),
         projects: path.resolve(__dirname, "projects.html")
       }
