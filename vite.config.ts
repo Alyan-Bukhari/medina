@@ -1,4 +1,5 @@
 import { finalizeSites } from "./lib/site-build.js";
+import { optimizeBuild } from "./lib/optimize-build.js";
 import fs from "node:fs";
 import path from "node:path";
 import tailwindcss from "@tailwindcss/vite";
@@ -164,7 +165,7 @@ const PROJECT_PAGES = [
 function copyStatic() {
   return {
     name: "copy-static",
-    closeBundle() {
+    async closeBundle() {
       const dist = path.resolve(__dirname, "dist");
       for (const dir of ["images", "css", "js"]) {
         const from = path.resolve(__dirname, dir);
@@ -308,6 +309,7 @@ function copyStatic() {
       fs.writeFileSync(path.join(dist, "robots.txt"), robotsTxt());
       fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemapXml(sitemapUrls));
       finalizeSites(dist);
+      await optimizeBuild(dist);
     }
   };
 }

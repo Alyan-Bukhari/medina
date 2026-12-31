@@ -7,7 +7,7 @@
   --stone: #f2e6d6;
   --paper: #fbf6ee;
   --terracotta: #af522a;
-  --brass: #8c6239;
+  --brass: #835a32;
   --olive: #6b6a44;
 
   --espresso-deep: var(--ink);
@@ -22,7 +22,7 @@
 
   --text: var(--ink);
   --bg: var(--stone);
-  --muted: color-mix(in srgb, var(--ink) 58%, var(--stone));
+  --muted: color-mix(in srgb, var(--ink) 68%, var(--stone));
   --line: color-mix(in srgb, var(--brass) 40%, var(--stone));
 
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
@@ -637,7 +637,9 @@ body.is-radial-pinned .float-contact {
 .loadbar i {
   display: block;
   height: 100%;
-  width: 0;
+  width: 100%;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
   background: var(--terracotta);
 }
 
@@ -5760,3 +5762,7 @@ html { scroll-padding-top: 100px; }
   .floor-tabs { flex-wrap: nowrap; overflow-x: auto; }
   .floor-tab { flex: 0 0 auto; white-space: nowrap; }
 }
+
+/* The hero still image is the first paint; the film fades in once it plays. */
+#hero .hero-video { opacity: 0; transition: opacity 0.5s ease; }
+#hero .hero-video.is-playing { opacity: 1; }

@@ -83,7 +83,7 @@
     if (!bar) return;
     const inner = $("i", bar);
     const finish = () => {
-      if (inner) inner.style.width = "100%";
+      if (inner) inner.style.transform = "none";
       bar.classList.add("is-done");
       setTimeout(() => bar.remove(), 700);
     };
@@ -91,8 +91,8 @@
       requestAnimationFrame(finish);
       return;
     }
-    if (inner) inner.style.transition = "width 0.7s var(--ease, cubic-bezier(0.22,1,0.36,1))";
-    if (inner) inner.style.width = "70%";
+    if (inner) inner.style.transition = "transform 0.7s var(--ease, cubic-bezier(0.22,1,0.36,1))";
+    if (inner) inner.style.transform = "scaleX(0.7)";
     window.addEventListener("load", finish, { once: true });
   }
 
@@ -108,7 +108,8 @@
   }
 
   function initHeroIntro() {
-    if (!motionOk() || typeof gsap === "undefined") return;
+    // On phones the text shows at once instead of waiting for the animation library.
+    if (!motionOk() || isMobile() || typeof gsap === "undefined") return;
     const bits = $$(".hero-lockup, .hero-scroll");
     if (!bits.length) return;
     gsap.from(bits, {
@@ -128,16 +129,20 @@
         video.pause();
         return;
       }
-      // The hero video is the heaviest asset on the page (about 4 MB, 1.5 MB on phones). Keep it
+      // The hero video is the heaviest asset on the page (about 4 MB, 0.8 MB on phones). Keep it
       // out of the critical load path: start it only once the page has loaded
       // and the main thread is idle, so it never competes with the hero image,
-      // fonts or first paint. The poster image shows until playback begins.
+      // fonts or first paint. The still image shows until playback begins.
       const srcEl = video.querySelector("source[data-src]");
       if (srcEl) {
         const loadVideo = () => {
           if (!srcEl.dataset.src) return;
           const small = srcEl.dataset.srcMobile && window.matchMedia("(max-width: 700px)").matches;
-          srcEl.src = small ? srcEl.dataset.srcMobile : srcEl.dataset.src;
+          const webm = small && srcEl.dataset.srcWebm && video.canPlayType('video/webm; codecs="vp9"') === "probably";
+          if (webm) srcEl.type = "video/webm";
+          srcEl.src = webm ? srcEl.dataset.srcWebm : small ? srcEl.dataset.srcMobile : srcEl.dataset.src;
+          // The still image stays visible underneath until the film is really playing.
+          video.addEventListener("playing", () => video.classList.add("is-playing"), { once: true });
           srcEl.removeAttribute("data-src");
           video.load();
           video.play().catch(() => {});
