@@ -398,7 +398,7 @@ export default function IntroAnimation({
             <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-primary">
               {eyebrow}
             </p>
-            <h2 className="mt-2 text-[clamp(2.2rem,6.5vw,4.8rem)] font-black uppercase leading-[0.92] tracking-tight text-foreground">
+            <h2 className="mt-2 text-[clamp(2rem,4.6vw,3.4rem)] font-black uppercase leading-[0.92] tracking-tight text-foreground">
               The full{" "}
               <em
                 className="font-medium"

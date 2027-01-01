@@ -36,10 +36,11 @@
   --fs-label: var(--fs-caption);
   --fs-body-sm: var(--fs-caption);
   --fs-ui: calc(var(--fs-caption) / 1.12);
-  --fs-h3: clamp(1.333rem, 2.2vw, 1.777rem);
-  --fs-h2: clamp(1.777rem, 4.4vw, 2.369rem);
-  --fs-h1: clamp(2.369rem, 6.8vw, 4.209rem);
-  --fs-hero: clamp(3.157rem, 8vw, 5.611rem);
+  --fs-h3: clamp(1.2rem, 1.9vw, 1.5rem);
+  --fs-h2: clamp(1.5rem, 3vw, 2.125rem);
+  --fs-section: clamp(1.6rem, 3.4vw, 2.4rem);
+  --fs-h1: clamp(1.85rem, 4vw, 2.9rem);
+  --fs-hero: clamp(2.6rem, 6vw, 4.5rem);
   --fs-stat: clamp(2.369rem, 5.2vw, 4.209rem);
 
   --ls-display: -0.02em;
@@ -317,7 +318,7 @@ ul {
 
 h2.display {
   font-weight: 500;
-  font-size: var(--fs-h1);
+  font-size: var(--fs-section);
 }
 
 h1.display,
@@ -327,7 +328,7 @@ h1.display,
 }
 
 .manifesto .display {
-  font-size: clamp(2.35rem, 8.2vw, 5.2rem);
+  font-size: clamp(1.7rem, 4.2vw, 3rem);
   max-width: 14em;
 }
 
@@ -915,7 +916,7 @@ body.is-radial-pinned .float-contact {
 .work .display {
   color: #fff;
   max-width: 12em;
-  font-size: clamp(2rem, 6.2vw, 3.5rem);
+  font-size: var(--fs-section);
 }
 
 .work-lead {
@@ -1092,7 +1093,7 @@ body.is-radial-pinned .float-contact {
 .manifesto h1,
 .manifesto h2.display {
   max-width: 14em;
-  font-size: clamp(2.35rem, 8.2vw, 5.2rem);
+  font-size: clamp(1.7rem, 4.2vw, 3rem);
   color: var(--espresso);
 }
 
@@ -1139,7 +1140,7 @@ body.is-radial-pinned .float-contact {
 
 .surfer-copy .display {
   color: #fff;
-  font-size: clamp(2.1rem, 6vw, 4.6rem);
+  font-size: var(--fs-section);
 }
 
 .surfer-line {
@@ -2002,7 +2003,7 @@ body.is-folio-series .folio-badge {
 .folio-card-body h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
   letter-spacing: -0.03em;
   text-transform: uppercase;
   line-height: 1.05;
@@ -2010,7 +2011,7 @@ body.is-folio-series .folio-badge {
 }
 
 .folio-card.is-featured h2 {
-  font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
 }
 
 .folio-card:hover h2 {
@@ -2137,7 +2138,7 @@ body.is-folio-series .folio-badge {
 
 .folio-next h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
   letter-spacing: var(--ls-display);
   text-transform: uppercase;
   max-width: 18ch;
@@ -2195,7 +2196,7 @@ body.is-folio-series .folio-badge {
 .contact-band .display {
   max-width: 14ch;
   color: var(--cream-hot);
-  font-size: clamp(2.1rem, 6.5vw, 4rem);
+  font-size: var(--fs-section);
 }
 
 .contact-list {
@@ -2673,7 +2674,7 @@ body.is-folio-series .folio-badge {
 .page-hero h1 {
   max-width: 16ch;
   color: var(--cream-hot);
-  font-size: clamp(2.1rem, 5vw, 3.85rem);
+  font-size: var(--fs-h1);
   line-height: 0.98;
   text-shadow: 0 2px 28px rgba(28, 21, 18, 0.45);
 }
@@ -3760,7 +3761,7 @@ body.is-dossier-archive .dossier-nav-inner {
 
   .manifesto h1 {
     max-width: none;
-    font-size: clamp(2.2rem, 11vw, 3.25rem);
+    font-size: clamp(1.7rem, 7vw, 2.1rem);
   }
 }
 
@@ -4133,7 +4134,7 @@ body.is-dossier.show-gallery .gallery {
 .floor-copy h3 {
   font-family: var(--font-italic);
   font-style: italic;
-  font-size: clamp(2.4rem, 5vw, 3.75rem);
+  font-size: clamp(1.5rem, 3vw, 2.125rem);
   font-weight: 500;
   letter-spacing: -0.02em;
   text-transform: none;
@@ -4216,7 +4217,7 @@ body.is-dossier.show-gallery .gallery {
 
 .pay-head-row h2 {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3.2vw, 2.15rem);
+  font-size: clamp(1.4rem, 2.8vw, 1.9rem);
   letter-spacing: -0.04em;
   text-transform: uppercase;
 }
@@ -4944,7 +4945,7 @@ html.apt-tour-open body {
 .models-3d h2 {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  font-size: clamp(1.5rem, 3.4vw, 2rem);
   letter-spacing: 0.02em;
   margin: 0 0 0.75rem;
 }
@@ -5113,7 +5114,7 @@ body {
   }
 
   .page-hero h1.display {
-    font-size: clamp(2rem, 9vw, 2.8rem);
+    font-size: clamp(1.85rem, 7.5vw, 2.4rem);
   }
 
   .key-facts {
@@ -5227,11 +5228,11 @@ body {
   }
 
   .folio-intro .display {
-    font-size: clamp(2.2rem, 9vw, 3.6rem);
+    font-size: var(--fs-h1);
   }
 
   .ceo-page .display {
-    font-size: clamp(2.2rem, 8vw, 3.4rem);
+    font-size: var(--fs-h1);
   }
 
   main {
@@ -5379,7 +5380,7 @@ body {
   }
 
   .hero-logo {
-    font-size: clamp(2.4rem, 11vw, 3.6rem);
+    font-size: clamp(2.3rem, 10vw, 3.2rem);
     text-shadow: none;
   }
 
@@ -5460,7 +5461,7 @@ body {
   .page-hero h1.display {
     max-width: none;
     color: var(--espresso);
-    font-size: clamp(2rem, 8.5vw, 2.9rem);
+    font-size: clamp(1.85rem, 7.5vw, 2.4rem);
   }
 
   .page-hero-loc {
@@ -5523,7 +5524,7 @@ html { scroll-padding-top: 100px; }
 }
 /* Shared content pages and keyboard-accessible project navigation. */
 .content-page { padding-top: 160px; padding-bottom: 100px; }
-.content-page h1 { font-size: clamp(2.3rem,5vw,4.8rem); line-height: 1.1; max-width: 1000px; margin-bottom: 28px; }
+.content-page h1 { font-size: var(--fs-h1); line-height: 1.1; max-width: 1000px; margin-bottom: 28px; }
 .page-lead { font-size: 1.15rem; line-height: 1.75; max-width: 760px; margin-bottom: 56px; }
 .enquiry-layout { display:grid; grid-template-columns: minmax(0,1.7fr) minmax(0,1fr); gap:64px; }
 .enquiry-form { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:32px; }
@@ -5573,7 +5574,7 @@ html { scroll-padding-top: 100px; }
 .folio-card.motion-ready.motion-visible { opacity: 1; transform: none; transition: opacity .55s ease var(--reveal-delay,0ms), transform .55s cubic-bezier(.2,.7,.2,1) var(--reveal-delay,0ms); }
 .heights-intro { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 3rem; }
 .heights-intro img { width: 100%; height: 28rem; object-fit: cover; border-radius: 2px; }
-.heights-intro h1 { font-size: clamp(2.5rem,6vw,5rem); line-height: 1.05; }
+.heights-intro h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); line-height: 1.05; }
 .heights-intro .folio-lead { margin-block: 1.5rem; }
 .folio-filters button { min-height: 44px; }
 @media (hover:hover) and (prefers-reduced-motion:no-preference) {
@@ -5742,7 +5743,7 @@ html { scroll-padding-top: 100px; }
 }
 @media (min-aspect-ratio: 10 / 11) and (max-width: 1200px) {
   .is-portrait-media .hero-media { width: 54%; }
-  .is-portrait-media .hero-logo { font-size: clamp(2.6rem, 6.2vw, 4.6rem); }
+  .is-portrait-media .hero-logo { font-size: clamp(2.5rem, 5.6vw, 4rem); }
   .is-portrait-media .hero-logo-sub { letter-spacing: 0.24em; line-height: 1.5; }
 }
 @media (max-aspect-ratio: 10 / 11) {
@@ -5798,3 +5799,5 @@ html { scroll-padding-top: 100px; }
 .blog-article p + .blog-sub, .blog-article ul + .blog-sub { margin-top:26px; }
 .blog-article .blog-sub + p { margin-top:6px; }
 .blog-article p a:not(.btn) { text-decoration:underline; text-underline-offset:3px; }
+
+@media (max-width: 860px) { .content-page .page-section h2 { font-size:1.4rem; } .content-page .page-section h3 { font-size:1.15rem; } }

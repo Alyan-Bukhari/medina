@@ -79,7 +79,7 @@ export default function CssImageStacking({
         <p className="text-center text-[10px] font-semibold uppercase tracking-[0.2em] text-[#8c6239]">
           {eyebrow}
         </p>
-        <h2 className="mt-3 text-center font-serif text-[clamp(2rem,5vw,3.5rem)] font-light uppercase tracking-tight">
+        <h2 className="mt-3 text-center font-serif text-[clamp(1.6rem,3.4vw,2.4rem)] font-light uppercase tracking-tight">
           {heading}
         </h2>
         <p className="mx-auto mt-4 max-w-md text-center text-sm text-muted-foreground">{body}</p>
