@@ -170,7 +170,7 @@ export function HeightsSeries() {
               <i className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#fbf6ee]" />
               Live · Phase 07
             </p>
-            <h1 className="font-serif text-[clamp(2.2rem,7vw,4.5rem)] font-medium uppercase leading-[0.95] tracking-[-0.03em] text-white drop-shadow-[0_2px_28px_rgba(0,0,0,0.4)]">
+            <h1 className="font-serif text-[clamp(2rem,4.6vw,3.4rem)] font-medium uppercase leading-[0.95] tracking-[-0.03em] text-white drop-shadow-[0_2px_28px_rgba(0,0,0,0.4)]">
               Madina Mall
               <span className="block">&amp; Residency</span>
             </h1>
@@ -216,7 +216,7 @@ export function HeightsSeries() {
           <p className="eyebrow mb-2 font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-[#8c6239]">
             The Madina Heights buildings
           </p>
-          <h2 className="font-serif text-[clamp(1.8rem,4vw,2.8rem)] font-medium uppercase leading-[1.05] tracking-[-0.03em] text-[#1c1512]">
+          <h2 className="font-serif text-[clamp(1.5rem,3vw,2.125rem)] font-medium uppercase leading-[1.05] tracking-[-0.03em] text-[#1c1512]">
             Every Madina Heights building, all in one <em className="italic font-normal">place.</em>
           </h2>
         </header>
